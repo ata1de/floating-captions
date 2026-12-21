@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>br.app.floatingcaptions</string>
+<key>CFBundleName</key><string>Floating Captions</string>
+<key>CFBundleExecutable</key><string>Captions</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>LSUIElement</key><true/>
+<key>NSSpeechRecognitionUsageDescription</key><string>Transcrever em inglês o áudio do Mac para gerar legendas locais.</string>
+<key>NSMicrophoneUsageDescription</key><string>Incluir sua voz no histórico da conversa quando você ativar o microfone.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Ouvir o áudio dos aplicativos para gerar legendas bilíngues.</string>
+</dict></plist>
